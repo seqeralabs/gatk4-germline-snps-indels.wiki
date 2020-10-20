@@ -1,0 +1,12 @@
+Welcome to the gatk4-germline-snps-indels wiki!
+
+These are temporary notes.
+
+WDL has :- 
+
+- `defined`
+- `pseudo-ternary operators`
+
+WDL doesn't have :- 
+
+`optional output`
