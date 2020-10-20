@@ -10,3 +10,5 @@ WDL has :-
 WDL doesn't have :- 
 
 - `optional output`
+
+The organization of various sections within a task, doesn't seem intuitive to a reader.
