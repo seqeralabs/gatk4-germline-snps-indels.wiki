@@ -9,4 +9,4 @@ WDL has :-
 
 WDL doesn't have :- 
 
-`optional output`
+- `optional output`
