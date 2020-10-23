@@ -6,6 +6,7 @@ WDL has :-
 
 - `defined`
 - `pseudo-ternary operators`
+- `parameter_meta`
 
 WDL doesn't have :- 
 
